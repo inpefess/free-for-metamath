@@ -43,8 +43,8 @@ the proofs:
 # Arguments for systems without "free for" concept
 
 [Tarksi](http://gdz.sub.uni-goettingen.de/dms/resolveppn/?PPN=GDZPPN002043203)
-wrote the following regardting notions of a variable occuring free
-and a term being free for a variable:
+wrote the following regarding notions of a variable occuring free and
+a term being free for a variable:
 
 > The relatively complicated character of these two notions is a
 > source of certain inconveniences of both practical and theoretical
@@ -62,7 +62,7 @@ Five years later,
 > like. Now proper substitution especially has been the main obstacle
 > to such unqualified extensions of standard logic
 
-Thirty years after Tarski,
+Thirty years after Tarski's paper,
 [Megill](https://doi.org/10.1305/ndjfl%2F1040149359) built a system
 without _free for_ concept that is _metalogically complete_ and laid
 it to the foundations of the Metamath's largest proofs collection,
@@ -71,7 +71,7 @@ it to the foundations of the Metamath's largest proofs collection,
 # Arguments for systems with "free for" concept
 
 Tarski's ideas were developed by [Kalish and
-Montague](https://eudml.org/doc/137773),
+Montague](https://eudml.org/doc/137773) and
 [Monk](https://eudml.org/doc/137773), applied by Cocchiarella to
 temporal logic in his [PhD thesis](https://hdl.handle.net/2022/22350)
 and later to second-order logic. Following Megill's development of
@@ -85,9 +85,9 @@ elementary logic contains an informal explanation of the _free for_
 concept: "in the substituted expressions we cannot admit any
 variables having the same form as the bound ones".
 
-And more than a half a century after Tarski, elementary courses in
-mathematical logic still employ these notions of "relatively
-complicated character".
+And more than a half a century after Tarksi's seminal paper,
+elementary courses in mathematical logic still employ these notions
+of "relatively complicated character".
 
 Moreover, even a more recent [textbook on modal
 logic](https://doi.org/10.1093/acprof:oso/9780195366587.001.0001)
@@ -97,7 +97,7 @@ considered "the main obstacle".
 
 Those seeking to encode a quantified axiomatisation of some
 philosophical logic (e.g. relevant as in this project) in Metamath,
-they essentially have two choices:
+have essentially two choices:
 
 * either build a new axiomatisation, without _free for_ concept and
 encode it instead, or
@@ -110,8 +110,8 @@ this project taking classical and relevant logics as examples).
 
 # Why Metamath
 
-Lifelong learners of logic wish to employ a computer system to verify
-exercises in yet another logic they study. Popular interactive
+Lifelong learners of logic may wish to employ a computer system to
+verify exercises in yet another logic they study. Popular interactive
 theorem provers such as [Mizar](https://mizar.uwb.edu.pl/),
 [Isabelle](https://isabelle.in.tum.de/),
 [Roque](https://rocq-prover.org/) or [Lean](https://lean-lang.org/) -
@@ -156,8 +156,31 @@ textbook systems" (where _free for_ is defined in the meta-language):
 
 This project proposes an answer to the question: how does one define
 _free for_ and related concepts as meta-language notions in the
-Metamath language? The evaluation of the "messiness" or "awkwardness"
-of the resulting axioms is left to the discretion of the user.
+Metamath language?
+
+In addition, I argue that the system does not become substantially
+more "awkward to work with" than one without the _free for_ concept.
+Proofs in the Metamath language include subproofs of syntactic
+correctness: before proving that some formula is deducible in a given
+formal system, one must prove that the formula belongs to the system's
+language. Rules defining a formal language are expressed as `$f`
+statements in the Metamath language. They are basically axioms but in
+contrast to `$a` statements, they are applied automatically in the
+background, so the user does not normally see them. Moreover, `$f`
+statement usage is not typically shown in standard proof
+representations (HTML or TeX), but it still is present (and
+necessarily verified) in Metamath code. When adding a recursive
+definition of a meta-predicate `is-free`, the situation changes on
+the surface: the user has to prove that some variable is free by
+applying the recursive definition of freedom, and these (boring
+indeed) proofs then go HTML and TeX representations since they are
+built using `$a` statements. But in fact, `improve` command of
+`metamath-exe` can find proofs of variable freedom automatically, and
+what belongs to HTML representation is an implementation detail of a
+particular proof assistant, not an intrinsic property of the Metamath
+language. With a proof assistant generating freedom proofs
+automatically and not showing them to the user by default, it is no
+more "messy" that what happens now with well-formedness proofs.
 
 # Verified
 
