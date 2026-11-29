@@ -3,11 +3,10 @@ $(
      Propositional theorems
 ###############################################################################
 
-There is another axiomatisation of the system R found in Chapter 10 from
-[Priest] p. 188. We provide one direction of the equivalence proof between it
-and the one we use. Here is a list of axioms from Chapter 10 from [Priest] p.
-188 and corresponding Metamath statements (rules R1 and R2 are exactly the
-same):
+Another axiomatisation of system R is found in Chapter 10 from [Priest] p. 188.
+We provide one direction of the proof of equivalence between this and our
+chosen axiomatisation. Here is a list of axioms from Chapter 10 from [Priest]
+p. 188 and corresponding Metamath statements (rules R1 and R2 are identical):
 
 (A1) ` ( \alpha \rightarrow \alpha ) `: ~ ax-85
 
@@ -43,9 +42,9 @@ same):
 (A12) ` ( \alpha \rightarrow ( ( \alpha \rightarrow \beta ) \rightarrow \beta )
 ) `: ~ pr-6
 
-Example 10.5.4 from [Priest] p. 204 also states that all classical tautologies
-expressed in terms of ` \wedge `, ` \vee `, and ` \lnot ` hold in the system R.
-We prove some of them here.
+Example 10.5.4 in [Priest] p. 204, states that all classical tautologies
+expressed using ` \wedge `, ` \vee `, and ` \lnot ` hold in system R. Several
+of these are proven below.
 $)
 
   ${

@@ -20,14 +20,14 @@ for_ (a variable),
 _substitutability_, and [Cocchiarella and
 Freund](https://doi.org/10.1093/acprof:oso/9780195366587.001.0001)
 prefer to call a substitution of a term having this property a
-_proper substitution_. Metamath literature typically talks about
-_proper substitution_, but _free for_ seems to be more common (see,
+_proper substitution_. Metamath literature typically refers to
+_proper substitution_, but _free for_ appears to be more common (see,
 e.g. [Stanford Encyclopedia of
 Philosophy](https://plato.stanford.edu/entries/quantification/#ClaQuaLogIde)).
 
 This repository includes 90 proofs from classical logic
 (propositional calculus, classical predicate calculus, and Peano
-arithmetic). Apart from that, there are also 49 proofs in [System
+arithmetic). Additionally, there are 48 proofs in [System
 R](https://plato.stanford.edu/entries/logic-relevance/logicr.html) of
 relevant logic, its quantification and arithmetic based on it
 (relevant arithmetic). You can browse generated representations of
@@ -43,8 +43,8 @@ the proofs:
 # Arguments for systems without "free for" concept
 
 [Tarksi](http://gdz.sub.uni-goettingen.de/dms/resolveppn/?PPN=GDZPPN002043203)
-wrote the following about notions of a variable occuring free and a
-term being free for a variable:
+wrote the following regardting notions of a variable occuring free
+and a term being free for a variable:
 
 > The relatively complicated character of these two notions is a
 > source of certain inconveniences of both practical and theoretical
@@ -53,9 +53,8 @@ term being free for a variable:
 > predicate logic for some theoretical purposes.
 
 Five years later,
-[Cocchiarella](https://doi.org/10.1305/ndjfl%2F1093893584) shed some
-light on what kind of "theoretical purposes" Tarksi probably had in
-mind:
+[Cocchiarella](https://doi.org/10.1305/ndjfl%2F1093893584) clarified
+"theoretical purposes" Tarksi likely intended:
 
 > it is highly desirable that we possess a formulation of both first
 > and second order logic which can be extended without qualification
@@ -71,7 +70,7 @@ it to the foundations of the Metamath's largest proofs collection,
 
 # Arguments for systems with "free for" concept
 
-Ideas of Tarski were developed by [Kalish and
+Tarski's ideas were developed by [Kalish and
 Montague](https://eudml.org/doc/137773),
 [Monk](https://eudml.org/doc/137773), applied by Cocchiarella to
 temporal logic in his [PhD thesis](https://hdl.handle.net/2022/22350)
@@ -86,8 +85,8 @@ elementary logic contains an informal explanation of the _free for_
 concept: "in the substituted expressions we cannot admit any
 variables having the same form as the bound ones".
 
-And more than a half a century after Tarski, elementary courses of
-mathematical logic still contain the same notions of "relatively
+And more than a half a century after Tarski, elementary courses in
+mathematical logic still employ these notions of "relatively
 complicated character".
 
 Moreover, even a more recent [textbook on modal
@@ -96,7 +95,7 @@ co-authored by Cocchiarella routinely gives an informal definition of
 proper substitution without mentioning that back in the day it was
 considered "the main obstacle".
 
-If anyone is to encode a quantified axiomatisation of some
+Those seeking to encode a quantified axiomatisation of some
 philosophical logic (e.g. relevant as in this project) in Metamath,
 they essentially have two choices:
 
@@ -104,24 +103,23 @@ they essentially have two choices:
 encode it instead, or
 * encode _free for_ concept in Metamath first.
 
-The latter is not suitable for a student doing first steps in a new
-logic and looking for a formal verifier, the latter could in
-principle be reusable for different logics (and we demonstrate it in
+The former is unsuitable for a student taking their first steps in a
+new logic and looking for a formal verifier, the latter is, in
+principle, reusable for different logics (and we demonstrate it in
 this project taking classical and relevant logics as examples).
 
 # Why Metamath
 
-Lifelong learners of logic might at some point want a computer system
-to verify some exercises they might be doing in yet another logic
-they study. Popular interactive theorem provers such as
-[Mizar](https://mizar.uwb.edu.pl/),
+Lifelong learners of logic wish to employ a computer system to verify
+exercises in yet another logic they study. Popular interactive
+theorem provers such as [Mizar](https://mizar.uwb.edu.pl/),
 [Isabelle](https://isabelle.in.tum.de/),
 [Roque](https://rocq-prover.org/) or [Lean](https://lean-lang.org/) -
 where one can define complex concepts and formalise (in principle)
-all mathematics starting from foundations - may seem like overkill
-for such a "simple" task. Furthermore, these systems are typically
-not designed to easily accommodate changes to the underlying logic.
-An ideal system would be one:
+all mathematics starting from foundations - may appear excessive for
+such a task. Furthermore, these systems are typically not designed to
+easily accommodate changes to the underlying logic. An ideal system
+would be one:
 
 * where one can specify Hilbert-style axioms and deduction rules
   similar to those found in logic textbooks
@@ -150,7 +148,7 @@ Metamath's largest proofs collection,
 but in the object-language.
 
 The abovementioned manual adds the following about "more typical
-textbook systems" (were _free for_ is defined in the meta-manguage):
+textbook systems" (where _free for_ is defined in the meta-language):
 
 > We could also define axioms for such systems directly, although the
 > recursive definitions of free variable and proper substitution
@@ -158,8 +156,8 @@ textbook systems" (were _free for_ is defined in the meta-manguage):
 
 This project proposes an answer to the question: how does one define
 _free for_ and related concepts as meta-language notions in the
-Metamath language? Evaluation of resulting axioms' "messiness" and
-"awkwardness" is left to personal taste of each Metamath user.
+Metamath language? The evaluation of the "messiness" or "awkwardness"
+of the resulting axioms is left to the discretion of the user.
 
 # Verified
 
@@ -214,7 +212,7 @@ To build PDF representation of the code (requires `pdflatex`):
 
 You can now open `[logic]/build/tex/main.pdf`.
 
-# Similar projects
+# Other projects of formalisation of relevant logics
 
 * Coq formalisation of implicational fragment of relevant logic R:
   [paper](https://doi.org/10.1007/s10817-020-09555-y)

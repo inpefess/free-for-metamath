@@ -5,8 +5,8 @@ $(
 
 ` \vdash \alpha ` means "` \alpha ` is a theorem"
 
-Since we plan extending this axiomatisation by Axiom A19 from [Slaney] p. 455:
-` \forall v_1 \alpha ` is an axiom if ` \alpha ` is an axiom, we define a
+As we plan to extend this axiomatisation by Axiom A19 from [Slaney] p. 455:
+` \forall v_1 \alpha ` is an axiom if ` \alpha ` is an axiom, we define the
 meta-predicate ` is-axiom `.
 
 ` is-axiom \alpha ` means "` \alpha ` is an axiom (schema)".
