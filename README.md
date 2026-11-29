@@ -42,7 +42,7 @@ the proofs:
 
 # Arguments for systems without "free for" concept
 
-[Tarksi](http://gdz.sub.uni-goettingen.de/dms/resolveppn/?PPN=GDZPPN002043203)
+[Tarski](http://gdz.sub.uni-goettingen.de/dms/resolveppn/?PPN=GDZPPN002043203)
 wrote the following regarding notions of a variable occuring free and
 a term being free for a variable:
 
@@ -54,7 +54,7 @@ a term being free for a variable:
 
 Five years later,
 [Cocchiarella](https://doi.org/10.1305/ndjfl%2F1093893584) clarified
-"theoretical purposes" Tarksi likely intended:
+"theoretical purposes" Tarski likely intended:
 
 > it is highly desirable that we possess a formulation of both first
 > and second order logic which can be extended without qualification
@@ -65,7 +65,7 @@ Five years later,
 Thirty years after Tarski's paper,
 [Megill](https://doi.org/10.1305/ndjfl%2F1040149359) built a system
 without _free for_ concept that is _metalogically complete_ and laid
-it to the foundations of the Metamath's largest proofs collection,
+it to the foundations of Metamath's largest proof collection,
 [set.mm](https://github.com/metamath/set.mm).
 
 # Arguments for systems with "free for" concept
@@ -85,7 +85,7 @@ elementary logic contains an informal explanation of the _free for_
 concept: "in the substituted expressions we cannot admit any
 variables having the same form as the bound ones".
 
-And more than a half a century after Tarksi's seminal paper,
+And more than a half a century after Tarski's seminal paper,
 elementary courses in mathematical logic still employ these notions
 of "relatively complicated character".
 
@@ -162,17 +162,17 @@ In addition, I argue that the system does not become substantially
 more "awkward to work with" than one without the _free for_ concept.
 Proofs in the Metamath language include subproofs of syntactic
 correctness: before proving that some formula is deducible in a given
-formal system, one must prove that the formula belongs to the system's
-language. Rules defining a formal language are expressed as `$f`
-statements in the Metamath language. They are basically axioms but in
-contrast to `$a` statements, they are applied automatically in the
-background, so the user does not normally see them. Moreover, `$f`
-statement usage is not typically shown in standard proof
+formal system, one must prove that the formula belongs to the
+system's language. Rules defining a formal language are expressed as
+`$f` statements in the Metamath language. They are basically axioms
+but in contrast to `$a` statements, they are applied automatically in
+the background, so the user does not normally see them. Moreover,
+`$f` statement usage is not typically shown in standard proof
 representations (HTML or TeX), but it still is present (and
 necessarily verified) in Metamath code. When adding a recursive
 definition of a meta-predicate `is-free`, the situation changes on
 the surface: the user has to prove that some variable is free by
-applying the recursive definition of freedom, and these (boring
+applying the recursive definition of freedom, and these (tedious
 indeed) proofs then go HTML and TeX representations since they are
 built using `$a` statements. But in fact, `improve` command of
 `metamath-exe` can find proofs of variable freedom automatically, and
