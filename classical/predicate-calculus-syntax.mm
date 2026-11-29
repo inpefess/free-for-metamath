@@ -8,14 +8,14 @@ $(
   Variables and terms
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
 
-In predicate calculus textbooks, variables are typically treated as
-meta-variables ranging over the actual variables of the predicate calculus. It
-makes no difference whether some variable is called ` v_1 ` or ` v_2 `.
-Crucially, however, variables with different names are indeed different
-variables. Substitution (sometimes called proper substitution) is typically
-governed by syntax-dependent rules, we will therefore explicitly (via a $d
-statement) instruct Metamath not to substitute meta-variables ranging over
-predicate calculus variables for one another in most cases.
+In predicate calculus, variables are typically treated as meta-variables
+ranging over the object variables of the calculus. It makes no difference
+whether some variable is called ` v_1 ` or ` v_2 `. Crucially, however,
+variables with different names are indeed different variables. Substitution
+(sometimes called proper substitution) is typically governed by
+syntax-dependent rules, we will therefore explicitly (via a $d statement)
+instruct Metamath not to substitute meta-variables ranging over predicate
+calculus variables for one another in most cases.
 
 ` variable v_1 ` means "` v_1 ` is a variable".
 
