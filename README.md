@@ -72,7 +72,7 @@ laid it to the foundations of Metamath's largest proof collection,
 
 Tarski's ideas were developed by [Kalish and
 Montague](https://eudml.org/doc/137773) and
-[Monk](https://eudml.org/doc/137773), applied by Cocchiarella to
+[Monk](https://eudml.org/doc/137774), applied by Cocchiarella to
 temporal logic in his [PhD thesis](https://hdl.handle.net/2022/22350)
 and later to second-order logic. Following Megill's development of
 `set.mm`,
