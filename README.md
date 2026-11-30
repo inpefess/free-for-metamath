@@ -12,7 +12,7 @@ A term `t` is _free for_ a variable `x` in a formula `A` if, and only
 if, no free occurrence of `x` in `A` lies within the scope of a
 quantification on `y`, where `y` is a variable which occurs in `t`.
 
-This property is known under different names:
+This property is referred to by different names:
 [Mendelson](https://doi.org/10.1201/b18519) calls such terms _free
 for_ (a variable),
 [Enderton](https://doi.org/10.1016/C2009-0-22107-6) - _substitutable_
@@ -43,8 +43,8 @@ the proofs:
 # Arguments for systems without "free for" concept
 
 [Tarski](http://gdz.sub.uni-goettingen.de/dms/resolveppn/?PPN=GDZPPN002043203)
-wrote the following regarding notions of a variable occuring free and
-a term being free for a variable:
+wrote the following regarding notions of a variable occurring free
+and a term being free for a variable:
 
 > The relatively complicated character of these two notions is a
 > source of certain inconveniences of both practical and theoretical
@@ -64,8 +64,8 @@ Five years later,
 
 Thirty years after Tarski's paper,
 [Megill](https://doi.org/10.1305/ndjfl%2F1040149359) built a system
-without _free for_ concept that is _metalogically complete_ and laid
-it to the foundations of Metamath's largest proof collection,
+without the _free for_ concept that is _metalogically complete_ and
+laid it to the foundations of Metamath's largest proof collection,
 [set.mm](https://github.com/metamath/set.mm).
 
 # Arguments for systems with "free for" concept
@@ -104,7 +104,7 @@ encode it instead, or
 * encode _free for_ concept in Metamath first.
 
 The former is unsuitable for a student taking their first steps in a
-new logic and looking for a formal verifier, the latter is, in
+new logic and looking for a formal verifier; the latter is, in
 principle, reusable for different logics (and we demonstrate it in
 this project taking classical and relevant logics as examples).
 
@@ -137,6 +137,7 @@ logic](https://us.metamath.org/qleuni/mmql.html).
 
 # Question answered by this project
 
+Regarding notions of free variables and terms free for a variable
 [The Metamath manual](https://us.metamath.org/#book) states that "it
 is possible to use the Metamath language to implement these
 concepts", yet provides no further details. I haven't found any
@@ -144,8 +145,8 @@ attempts to define _free for_ at meta-level in other Metamath proof
 collections.
 
 Metamath's largest proofs collection,
-[set.mm](https://github.com/metamath/set.mm) defines free variables
-but in the object-language.
+[set.mm](https://github.com/metamath/set.mm), defines free variables
+but only in the object-language.
 
 The abovementioned manual adds the following about "more typical
 textbook systems" (where _free for_ is defined in the meta-language):
@@ -164,23 +165,24 @@ Proofs in the Metamath language include subproofs of syntactic
 correctness: before proving that some formula is deducible in a given
 formal system, one must prove that the formula belongs to the
 system's language. Rules defining a formal language are expressed as
-`$f` statements in the Metamath language. They are basically axioms
-but in contrast to `$a` statements, they are applied automatically in
-the background, so the user does not normally see them. Moreover,
-`$f` statement usage is not typically shown in standard proof
-representations (HTML or TeX), but it still is present (and
-necessarily verified) in Metamath code. When adding a recursive
-definition of a meta-predicate `is-free`, the situation changes on
-the surface: the user has to prove that some variable is free by
-applying the recursive definition of freedom, and these (tedious
-indeed) proofs then go HTML and TeX representations since they are
-built using `$a` statements. But in fact, `improve` command of
-`metamath-exe` can find proofs of variable freedom automatically, and
-what belongs to HTML representation is an implementation detail of a
-particular proof assistant, not an intrinsic property of the Metamath
-language. With a proof assistant generating freedom proofs
-automatically and not showing them to the user by default, it is no
-more "messy" that what happens now with well-formedness proofs.
+`$a` statements in the Metamath language, in the same way as the
+logical axioms are. In contrast to their logical counterparts, they
+are applied automatically in the background, so the user does not
+normally see them. Moreover, their usage is not typically shown in
+standard proof representations (HTML or TeX), but it still is present
+(and necessarily verified) in Metamath code. When adding a recursive
+definition of a meta-predicate `not-free`, the situation changes on
+the surface: the user has to prove that some variable is not free by
+applying the recursive definition of freedom, and these (admittedly
+tedious) proofs then appear in the HTML and TeX representations since
+they do not belong to grammar rules proper. However, the `improve`
+command of `metamath-exe` can find proofs of variable non-freedom
+automatically, and what belongs to HTML representation is an
+implementation detail of a particular proof assistant, not an
+intrinsic property of the Metamath language. With a proof assistant
+generating non-freedom proofs automatically and not showing them to
+the user by default, it would be no more "messy" than what happens
+now with well-formedness proofs.
 
 # Verified
 
