@@ -415,7 +415,7 @@ $)
     $( Term replacement in ternary functions.  (Contributed by Boris Shminke,
        18-Oct-2026.) $)
     ax-40 $a term-replacement t_1 , v_1 , f_1^3 ( t_2 , t_4 , t_6 ) , f_1^3 (
-    t_3 , t_5 , t_5 ) $.
+    t_3 , t_5 , t_7 ) $.
   $}
 
   ${
