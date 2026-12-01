@@ -101,12 +101,14 @@ jobs:
         with:
           name: relevant-pdf
           path: pages/relevant/tex
-      - name: Move PDF files
+      - name: Move PDF files and index.html
         run: |
           mv pages/classical/tex/main.pdf pages/classical
           rmdir pages/classical/tex
           mv pages/relevant/tex/main.pdf pages/relevant
-          rmdir pages/relevant/tex          
+          rmdir pages/relevant/tex
+          mv pages/classical/upper-index.html pages/index.html
+          rm pages/relevant/upper-index.html
       - name: Upload HTML Build
         uses: actions/upload-pages-artifact@v5
         with:
