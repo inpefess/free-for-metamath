@@ -34,10 +34,10 @@ relevant logic, its quantification and arithmetic based on it
 the proofs:
 
 * classical logic:
-  [HTML](https://inpefess.github.io/free-for-metamath/classical/mmtheorems.html)
+  [HTML](https://inpefess.github.io/free-for-metamath/classical/)
   [PDF](https://inpefess.github.io/free-for-metamath/classical/main.pdf)
 * relevant logic:
-  [HTML](https://inpefess.github.io/free-for-metamath/relevant/mmtheorems.html)
+  [HTML](https://inpefess.github.io/free-for-metamath/relevant/)
   [PDF](https://inpefess.github.io/free-for-metamath/relevant/main.pdf)
 
 # Arguments for systems without "free for" concept
@@ -226,7 +226,7 @@ To build HTML representation of the code:
 ./build-html.sh
 ```
 
-You can now open `[logic]/build/html/mmtheorems.html` in your browser
+You can now open `[logic]/build/html/index.html` in your browser
 (replace `[logic]` by classical or relevant).
 
 To build PDF representation of the code (requires `pdflatex`):
