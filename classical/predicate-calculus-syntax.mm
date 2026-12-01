@@ -279,7 +279,7 @@ $)
   $}
 
   ${
-    $d v_1 v_2 $.
+    $d v_1 v_2 $.  $d v_2 t_1 $.
     es-39 $e substitutable t_1 , v_1 , \alpha $.
     $( If ` v_2 ` does not occur in ` t_1 ` and ` t_1 ` is substitutable for
        ` v_1 ` in ` \alpha ` , then ` t_1 ` is substitutable for ` v_1 ` in
