@@ -1,0 +1,6 @@
+* [Why use Metamath](./why-metamath.md)
+* [Why formalise relevant logic](./why-relevant-logic.md)
+* [More on _free for_](./free-for-history.md)
+* [Is _free for_ that bad for Metamath](./free-for-in-practice.md)
+* [How to build this project](./how-to-build.md)
+* [Explanation of typecodes used](./typecodes.md)
